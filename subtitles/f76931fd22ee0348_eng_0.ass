@@ -1,0 +1,371 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.05,0:00:06.81,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:00:07.01,0:00:09.73,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:00:24.17,0:00:26.93,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:38.93,0:00:40.17,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:00:42.81,0:00:44.05,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:00:46.77,0:00:48.33,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:00:48.53,0:00:51.21,Default,,0,0,0,,- This is gonna be so sweet.\N- 'What are you doing?'
+Dialogue: 0,0:00:51.41,0:00:53.57,Default,,0,0,0,,Wha.. Who-o-o-a!
+Dialogue: 0,0:00:55.25,0:00:57.93,Default,,0,0,0,,Please tell me this\Nisn't another ridiculous prank.
+Dialogue: 0,0:00:58.13,0:01:00.85,Default,,0,0,0,,Okay.\NIt's not a ridiculous prank.
+Dialogue: 0,0:01:01.05,0:01:02.97,Default,,0,0,0,,It's a brilliant one. Ha ha!
+Dialogue: 0,0:01:03.17,0:01:04.33,Default,,0,0,0,,Alright, check it out.
+Dialogue: 0,0:01:04.53,0:01:06.49,Default,,0,0,0,,Remember how Cyborg\Nput red dye in my shampoo
+Dialogue: 0,0:01:06.69,0:01:08.17,Default,,0,0,0,,and I turned brown for two days?
+Dialogue: 0,0:01:08.37,0:01:10.53,Default,,0,0,0,,Well, sister, it's payback time.
+Dialogue: 0,0:01:10.73,0:01:14.65,Default,,0,0,0,,I give you,\NThe Beast Boy lnsta-Lube 9000.
+Dialogue: 0,0:01:14.85,0:01:16.97,Default,,0,0,0,,{\i1}See, when Chrome Dome\Nsteps around the corner{\i0}
+Dialogue: 0,0:01:17.17,0:01:19.85,Default,,0,0,0,,{\i1}his foot tugs the string,\Nthe string trips the lever{\i0}
+Dialogue: 0,0:01:20.05,0:01:23.37,Default,,0,0,0,,the lever releases\Nthe mother of all rubber bands
+Dialogue: 0,0:01:23.57,0:01:26.41,Default,,0,0,0,,which sends a balloon load\Nof motor oil flying right at him
+Dialogue: 0,0:01:26.61,0:01:28.77,Default,,0,0,0,,and whoosh!\NPretty clever, huh?
+Dialogue: 0,0:01:29.97,0:01:31.21,Default,,0,0,0,,You're a genius.
+Dialogue: 0,0:01:31.41,0:01:33.17,Default,,0,0,0,,It's just a little\Ngood clean dirty fun.
+Dialogue: 0,0:01:33.37,0:01:34.97,Default,,0,0,0,,[door opens]
+Dialogue: 0,0:01:35.17,0:01:36.97,Default,,0,0,0,,Here he comes. Whoa!
+Dialogue: 0,0:01:37.17,0:01:38.93,Default,,0,0,0,,- I do not think--\N- Shh!
+Dialogue: 0,0:01:39.13,0:01:40.53,Default,,0,0,0,,- But what if--\N- Shh!
+Dialogue: 0,0:01:42.13,0:01:43.57,Default,,0,0,0,,- 'Why are we hiding?'\N- Shh!
+Dialogue: 0,0:01:43.77,0:01:46.09,Default,,0,0,0,,[gasps]\NAh-ah. Aah!
+Dialogue: 0,0:01:46.29,0:01:48.57,Default,,0,0,0,,Cyborg? You can't be Cyborg.
+Dialogue: 0,0:01:48.77,0:01:51.65,Default,,0,0,0,,- I can't?\N- If you're you, then who's..
+Dialogue: 0,0:01:56.57,0:01:57.81,Default,,0,0,0,,[Creaks]
+Dialogue: 0,0:01:59.49,0:02:04.17,Default,,0,0,0,,No-o-o!
+Dialogue: 0,0:02:05.65,0:02:07.01,Default,,0,0,0,,Eek!
+Dialogue: 0,0:02:07.21,0:02:08.61,Default,,0,0,0,,Boom
+Dialogue: 0,0:02:10.73,0:02:11.77,Default,,0,0,0,,Starfire!
+Dialogue: 0,0:02:14.09,0:02:15.13,Default,,0,0,0,,You Okay?
+Dialogue: 0,0:02:16.53,0:02:18.05,Default,,0,0,0,,This is punishment?
+Dialogue: 0,0:02:18.25,0:02:20.25,Default,,0,0,0,,I did something wrong?
+Dialogue: 0,0:02:20.45,0:02:22.45,Default,,0,0,0,,You didn't. He did.
+Dialogue: 0,0:02:24.53,0:02:25.93,Default,,0,0,0,,Star, it was..
+Dialogue: 0,0:02:26.13,0:02:27.89,Default,,0,0,0,,You weren't supposed to, uh..
+Dialogue: 0,0:02:29.01,0:02:30.77,Default,,0,0,0,,I didn't"
+Dialogue: 0,0:02:30.97,0:02:34.33,Default,,0,0,0,,[chuckles] Just remember to\Nchange that oil every 3000 miles.
+Dialogue: 0,0:02:34.53,0:02:35.93,Default,,0,0,0,,[chuckles nervously]
+Dialogue: 0,0:02:36.13,0:02:38.21,Default,,0,0,0,,On my planet, we have a name
+Dialogue: 0,0:02:38.41,0:02:40.73,Default,,0,0,0,,for those who do\Nsuch terrible things.
+Dialogue: 0,0:02:40.93,0:02:45.25,Default,,0,0,0,,You are\Na, a Clorbag Varblernelk!
+Dialogue: 0,0:02:45.45,0:02:47.97,Default,,0,0,0,,- I'm a what-bag?\N- 'You heard the lady.'
+Dialogue: 0,0:02:48.17,0:02:50.17,Default,,0,0,0,,You are such a Clorbag.
+Dialogue: 0,0:02:50.37,0:02:52.49,Default,,0,0,0,,Come on, you guys.\NCan't anybody take a joke?
+Dialogue: 0,0:02:52.69,0:02:54.57,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:02:54.77,0:02:56.17,Default,,0,0,0,,Titans, trouble!
+Dialogue: 0,0:03:01.89,0:03:04.41,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:03:04.61,0:03:05.89,Default,,0,0,0,,{\i1}H'{\i0} When there's trouble {\i1}H'{\i0}
+Dialogue: 0,0:03:06.09,0:03:08.93,Default,,0,0,0,,N' You know who to call N'
+Dialogue: 0,0:03:09.13,0:03:09.89,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:03:10.09,0:03:11.49,Default,,0,0,0,,{\i1}N'{\i0} From their tower {\i1}H'{\i0}
+Dialogue: 0,0:03:11.69,0:03:14.45,Default,,0,0,0,,NThey can see it all {\i1}H'{\i0}
+Dialogue: 0,0:03:14.65,0:03:15.93,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:03:16.13,0:03:18.73,Default,,0,0,0,,{\i1}N{\i0} When there's evil\Non the attack {\i1}N'{\i0}
+Dialogue: 0,0:03:18.93,0:03:21.37,Default,,0,0,0,,N' You can rest\Nknowing they got your back {\i1}N'{\i0}
+Dialogue: 0,0:03:21.57,0:03:25.77,Default,,0,0,0,,{\i1}N{\i0} 'Cause when the world\Nneeds heroes on patrol {\i1}H'{\i0}
+Dialogue: 0,0:03:25.97,0:03:26.89,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:03:27.09,0:03:28.01,Default,,0,0,0,,{\i1}N' G0 N'{\i0}
+Dialogue: 0,0:03:29.73,0:03:34.01,Default,,0,0,0,,{\i1}N{\i0} With their superpowers\Nthey unite H'
+Dialogue: 0,0:03:34.21,0:03:35.45,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:03:35.65,0:03:39.69,Default,,0,0,0,,{\i1}N{\i0} Never met a villain\Nthat they liked N'
+Dialogue: 0,0:03:39.89,0:03:41.13,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:03:41.33,0:03:43.77,Default,,0,0,0,,{\i1}H'{\i0} They've got\Nthe bad guys on the run {\i1}N'{\i0}
+Dialogue: 0,0:03:43.97,0:03:46.37,Default,,0,0,0,,{\i1}H'{\i0} They never stop\Ntill the job gets done N'
+Dialogue: 0,0:03:46.57,0:03:50.81,Default,,0,0,0,,{\i1}N{\i0} 'Cause when the world\Nis losing all control N'
+Dialogue: 0,0:03:51.01,0:03:51.93,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:03:52.13,0:03:53.13,Default,,0,0,0,,{\i1}N' G0 N'{\i0}
+Dialogue: 0,0:03:54.81,0:03:56.65,Default,,0,0,0,,{\i1}N' One two three four go N'{\i0}
+Dialogue: 0,0:03:56.85,0:03:57.69,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans NH'
+Dialogue: 0,0:04:01.01,0:04:03.13,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:04:04.17,0:04:06.09,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:04:06.29,0:04:08.25,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:04:09.29,0:04:12.05,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:04:15.37,0:04:17.29,Default,,0,0,0,,May we have fun here, brother?
+Dialogue: 0,0:04:17.49,0:04:20.21,Default,,0,0,0,,Of course.\NWe are Thunder and Lightning.
+Dialogue: 0,0:04:20.41,0:04:22.25,Default,,0,0,0,,We may do whatever we please!
+Dialogue: 0,0:04:22.45,0:04:25.89,Default,,0,0,0,,'Look, brother.\NI command the sparks to dance!'
+Dialogue: 0,0:04:26.09,0:04:27.89,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:04:28.09,0:04:31.25,Default,,0,0,0,,Amusing.\NNow listen as I make music.
+Dialogue: 0,0:04:36.33,0:04:37.81,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:04:38.01,0:04:41.97,Default,,0,0,0,,Let all who pass this way\Nknow Lightning was here!
+Dialogue: 0,0:04:42.17,0:04:43.73,Default,,0,0,0,,And Thunder too!
+Dialogue: 0,0:04:43.93,0:04:44.69,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:04:44.89,0:04:46.49,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:04:46.69,0:04:48.53,Default,,0,0,0,,[car alarms beeping]
+Dialogue: 0,0:04:48.73,0:04:50.45,Default,,0,0,0,,[both laughing]
+Dialogue: 0,0:04:50.65,0:04:52.29,Default,,0,0,0,,Most amusing.
+Dialogue: 0,0:04:52.49,0:04:55.05,Default,,0,0,0,,(Robin)\NHate to break it to you.
+Dialogue: 0,0:04:55.25,0:04:57.45,Default,,0,0,0,,But you guys have\Na lousy sense of humor.
+Dialogue: 0,0:04:57.65,0:04:59.93,Default,,0,0,0,,This ends...now!
+Dialogue: 0,0:05:00.13,0:05:02.61,Default,,0,0,0,,No one gives orders\Nto Thunder and Lightning.
+Dialogue: 0,0:05:02.81,0:05:04.57,Default,,0,0,0,,Taste my power!
+Dialogue: 0,0:05:05.65,0:05:08.41,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:05:18.33,0:05:19.93,Default,,0,0,0,,[screams]
+Dialogue: 0,0:05:20.13,0:05:21.09,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:05:21.29,0:05:23.05,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:05:26.05,0:05:27.29,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:05:29.25,0:05:30.13,Default,,0,0,0,,[groans]
+Dialogue: 0,0:05:32.41,0:05:33.33,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:05:40.21,0:05:42.01,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:05:44.13,0:05:46.17,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:05:46.37,0:05:47.21,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:05:51.93,0:05:53.01,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:05:55.25,0:05:56.57,Default,,0,0,0,,[screams]
+Dialogue: 0,0:05:56.77,0:05:58.09,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:05:58.29,0:06:00.13,Default,,0,0,0,,Your powers are strong
+Dialogue: 0,0:06:00.33,0:06:01.97,Default,,0,0,0,,but mine are stronger.
+Dialogue: 0,0:06:02.17,0:06:04.13,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:06:06.13,0:06:07.89,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:08.09,0:06:11.29,Default,,0,0,0,,Your power of the animals\Nis impressive, green one.
+Dialogue: 0,0:06:11.49,0:06:13.33,Default,,0,0,0,,Rise so we may do battle.
+Dialogue: 0,0:06:13.53,0:06:15.45,Default,,0,0,0,,Why are you doing this?
+Dialogue: 0,0:06:15.65,0:06:19.41,Default,,0,0,0,,Because it is not sporting\Nto attack an unready opponent.
+Dialogue: 0,0:06:19.61,0:06:22.09,Default,,0,0,0,,No. Why are you\Nwrecking everything?
+Dialogue: 0,0:06:22.29,0:06:25.41,Default,,0,0,0,,Um...because it is amusing?
+Dialogue: 0,0:06:25.61,0:06:27.37,Default,,0,0,0,,Do they look amused?
+Dialogue: 0,0:06:29.81,0:06:32.65,Default,,0,0,0,,- L..\N- This isn't funny. It's wrong.
+Dialogue: 0,0:06:32.85,0:06:33.81,Default,,0,0,0,,[screams]
+Dialogue: 0,0:06:34.01,0:06:36.13,Default,,0,0,0,,Ah, the thrill of victory.
+Dialogue: 0,0:06:36.33,0:06:39.21,Default,,0,0,0,,Come, Thunder.\NWe shall seek more amusement.
+Dialogue: 0,0:06:45.45,0:06:46.85,Default,,0,0,0,,B-b-b-l-e-h!
+Dialogue: 0,0:06:47.05,0:06:49.21,Default,,0,0,0,,- Well, that was a shock.\N- Hmph!
+Dialogue: 0,0:06:49.41,0:06:52.49,Default,,0,0,0,,So...l'm guessing\Nyou're still mad?
+Dialogue: 0,0:06:52.69,0:06:54.49,Default,,0,0,0,,Okay, team,\Nwe have to find those guys
+Dialogue: 0,0:06:54.69,0:06:56.01,Default,,0,0,0,,before they do any more damage.
+Dialogue: 0,0:06:56.21,0:06:57.65,Default,,0,0,0,,Cyborg, search the west side.
+Dialogue: 0,0:06:57.85,0:07:00.13,Default,,0,0,0,,Raven, the east.\NI'll take downtown.
+Dialogue: 0,0:07:00.33,0:07:03.45,Default,,0,0,0,,Beast Boy, you and Star\Nscan from the skies.
+Dialogue: 0,0:07:03.65,0:07:07.57,Default,,0,0,0,,Um, maybe Cyborg should\Ncome with me instead?
+Dialogue: 0,0:07:07.77,0:07:09.89,Default,,0,0,0,,Cyborg can't fly.
+Dialogue: 0,0:07:10.09,0:07:11.41,Default,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:07:11.61,0:07:13.57,Default,,0,0,0,,Have a nice flight,\Nmy little Clorbag.
+Dialogue: 0,0:07:15.89,0:07:18.65,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:07:20.21,0:07:21.49,Default,,0,0,0,,Magnificent!
+Dialogue: 0,0:07:21.69,0:07:23.69,Default,,0,0,0,,We can make much mischief here.
+Dialogue: 0,0:07:25.33,0:07:28.09,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:07:32.61,0:07:35.49,Default,,0,0,0,,Brother, did you see what |..
+Dialogue: 0,0:07:35.69,0:07:37.21,Default,,0,0,0,,Something troubles you?
+Dialogue: 0,0:07:37.41,0:07:39.37,Default,,0,0,0,,The green one's words.
+Dialogue: 0,0:07:39.57,0:07:41.49,Default,,0,0,0,,He says our fun is..
+Dialogue: 0,0:07:41.69,0:07:43.45,Default,,0,0,0,,...wrong.
+Dialogue: 0,0:07:43.65,0:07:45.37,Default,,0,0,0,,Uaughs]\NWrong?
+Dialogue: 0,0:07:45.57,0:07:47.17,Default,,0,0,0,,He speaks nonsense, brother.
+Dialogue: 0,0:07:47.37,0:07:49.17,Default,,0,0,0,,How could\Nsuch amusement be wrong?
+Dialogue: 0,0:07:49.37,0:07:51.93,Default,,0,0,0,,The fun is only beginning.
+Dialogue: 0,0:07:53.33,0:07:56.09,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:07:58.41,0:08:00.37,Default,,0,0,0,,[Squawks]
+Dialogue: 0,0:08:00.57,0:08:02.85,Default,,0,0,0,,Well, either they were just here
+Dialogue: 0,0:08:03.05,0:08:05.89,Default,,0,0,0,,or this is the ugliest\Nmodern art I've ever seen.
+Dialogue: 0,0:08:06.09,0:08:09.57,Default,,0,0,0,,You are not funny.\NYou are a Clorbag Varblernelk.
+Dialogue: 0,0:08:09.77,0:08:11.73,Default,,0,0,0,,Come on, Star.
+Dialogue: 0,0:08:11.93,0:08:13.37,Default,,0,0,0,,You can't stay mad forever.
+Dialogue: 0,0:08:13.57,0:08:15.77,Default,,0,0,0,,What? Do I have to do the face?
+Dialogue: 0,0:08:15.97,0:08:18.33,Default,,0,0,0,,You know\Nyou can't resist the face.
+Dialogue: 0,0:08:20.01,0:08:22.41,Default,,0,0,0,,Meow.
+Dialogue: 0,0:08:22.61,0:08:23.61,Default,,0,0,0,,Hmph!
+Dialogue: 0,0:08:26.45,0:08:29.85,Default,,0,0,0,,Meow. She resisted the face.
+Dialogue: 0,0:08:30.05,0:08:31.33,Default,,0,0,0,,Just talk to me, Star.
+Dialogue: 0,0:08:31.53,0:08:32.81,Default,,0,0,0,,Come on, this is no fun.
+Dialogue: 0,0:08:32.97,0:08:35.17,Default,,0,0,0,,(Lightning)\N'Wrong again, green one.'
+Dialogue: 0,0:08:35.37,0:08:36.77,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:08:36.97,0:08:38.93,Default,,0,0,0,,[Lightning laughing]
+Dialogue: 0,0:08:41.61,0:08:44.37,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:08:49.85,0:08:50.73,Default,,0,0,0,,Ha!
+Dialogue: 0,0:08:56.53,0:08:58.73,Default,,0,0,0,,[screeches]
+Dialogue: 0,0:08:58.93,0:09:00.33,Default,,0,0,0,,[squeaks]
+Dialogue: 0,0:09:03.85,0:09:05.17,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:09:05.37,0:09:07.85,Default,,0,0,0,,Your animal forms\Ncannot protect you forever!
+Dialogue: 0,0:09:08.05,0:09:09.17,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:09:09.37,0:09:10.57,Default,,0,0,0,,Oh! Ugh!
+Dialogue: 0,0:09:13.09,0:09:14.25,Default,,0,0,0,,Aah!
+Dialogue: 0,0:09:14.45,0:09:15.29,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:09:17.85,0:09:19.81,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:09:21.01,0:09:21.89,Default,,0,0,0,,[growls]
+Dialogue: 0,0:09:27.53,0:09:29.21,Default,,0,0,0,,Aah! Oh!
+Dialogue: 0,0:09:30.69,0:09:32.09,Default,,0,0,0,,I don't want to hurt you
+Dialogue: 0,0:09:32.29,0:09:34.09,Default,,0,0,0,,and I don't think\Nyou want hurt me.
+Dialogue: 0,0:09:34.29,0:09:36.13,Default,,0,0,0,,Pain does not amuse us.
+Dialogue: 0,0:09:36.33,0:09:37.57,Default,,0,0,0,,Could've fooled me.
+Dialogue: 0,0:09:37.77,0:09:40.13,Default,,0,0,0,,Keep playing rough and\Ninnocent people will get hurt.
+Dialogue: 0,0:09:48.13,0:09:49.17,Default,,0,0,0,,[wailing]
+Dialogue: 0,0:09:50.41,0:09:51.53,Default,,0,0,0,,Boom
+Dialogue: 0,0:09:51.73,0:09:52.61,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:54.77,0:09:55.65,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:09:55.85,0:09:57.05,Default,,0,0,0,,Star!
+Dialogue: 0,0:10:04.21,0:10:05.97,Default,,0,0,0,,(male #1)\N'Your gifts are your own.'
+Dialogue: 0,0:10:06.17,0:10:08.57,Default,,0,0,0,,'Who are they to tell you\Nhow to use them?'
+Dialogue: 0,0:10:08.77,0:10:11.05,Default,,0,0,0,,And who are you\Nthat commands such power?
+Dialogue: 0,0:10:11.25,0:10:12.29,Default,,0,0,0,,Show yourself!
+Dialogue: 0,0:10:12.57,0:10:14.17,Default,,0,0,0,,As you wish.
+Dialogue: 0,0:10:15.49,0:10:18.29,Default,,0,0,0,,Iam but a humble old man
+Dialogue: 0,0:10:18.77,0:10:20.73,Default,,0,0,0,,whose power is drawn from nature
+Dialogue: 0,0:10:20.93,0:10:22.21,Default,,0,0,0,,like your own.
+Dialogue: 0,0:10:22.41,0:10:26.29,Default,,0,0,0,,Come with me and sow as much\Ndestruction as you please.
+Dialogue: 0,0:10:27.21,0:10:29.09,Default,,0,0,0,,Yes! More fun!
+Dialogue: 0,0:10:31.05,0:10:33.21,Default,,0,0,0,,Will we harm anyone?
+Dialogue: 0,0:10:33.41,0:10:36.37,Default,,0,0,0,,What? The green one\Nhas poisoned your mind.
+Dialogue: 0,0:10:36.57,0:10:40.77,Default,,0,0,0,,This destruction..\NWill we harm the innocent?
+Dialogue: 0,0:10:40.97,0:10:42.85,Default,,0,0,0,,Would it matter if you did?
+Dialogue: 0,0:10:43.05,0:10:45.89,Default,,0,0,0,,You are unique, gifted, better.
+Dialogue: 0,0:10:46.09,0:10:49.01,Default,,0,0,0,,Why should anything interfere\Nwith your enjoyment?
+Dialogue: 0,0:10:49.21,0:10:52.25,Default,,0,0,0,,Iam going. Follow if you wish.
+Dialogue: 0,0:10:54.05,0:10:57.05,Default,,0,0,0,,Come, brother, and leave\Nyour foolish thoughts behind.
+Dialogue: 0,0:11:06.41,0:11:08.93,Default,,0,0,0,,Star? Starfire?
+Dialogue: 0,0:11:09.13,0:11:10.45,Default,,0,0,0,,Where are you?
+Dialogue: 0,0:11:10.65,0:11:13.21,Default,,0,0,0,,Come on, give me a sign here.
+Dialogue: 0,0:11:13.41,0:11:15.13,Default,,0,0,0,,You have to be\Nalright, okay?
+Dialogue: 0,0:11:15.33,0:11:17.77,Default,,0,0,0,,'Cause|“\NIt was just a joke, you know.
+Dialogue: 0,0:11:17.97,0:11:19.65,Default,,0,0,0,,Back at the tower and..
+Dialogue: 0,0:11:19.85,0:11:21.49,Default,,0,0,0,,...l'm sorry.
+Dialogue: 0,0:11:21.69,0:11:24.69,Default,,0,0,0,,I never said it,\Nbut I'm really, really sorry.
+Dialogue: 0,0:11:24.89,0:11:26.41,Default,,0,0,0,,It was supposed to be funny
+Dialogue: 0,0:11:26.61,0:11:27.89,Default,,0,0,0,,and you could have\Nbeen hurt and..
+Dialogue: 0,0:11:28.09,0:11:29.53,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:11:29.73,0:11:31.49,Default,,0,0,0,,I'm a total Clorbag.
+Dialogue: 0,0:11:33.77,0:11:34.65,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:37.17,0:11:38.61,Default,,0,0,0,,Starfire!
+Dialogue: 0,0:11:38.81,0:11:39.81,Default,,0,0,0,,Meow!
+Dialogue: 0,0:11:41.17,0:11:42.29,Default,,0,0,0,,[Starfire giggling]
+Dialogue: 0,0:11:42.49,0:11:45.41,Default,,0,0,0,,'Iam glad\Nyou are unharmed as well.'
+Dialogue: 0,0:11:45.61,0:11:47.73,Default,,0,0,0,,lam {\i1}so{\i0} sorry.
+Dialogue: 0,0:11:47.93,0:11:51.09,Default,,0,0,0,,- You got to forgive me.\N- I already have.
+Dialogue: 0,0:11:51.29,0:11:54.49,Default,,0,0,0,,Now those evil brothers\Nmust be made to apologize.
+Dialogue: 0,0:11:54.69,0:11:56.37,Default,,0,0,0,,I don't think they are evil.
+Dialogue: 0,0:11:56.57,0:11:58.37,Default,,0,0,0,,I think they're just like me.
+Dialogue: 0,0:12:04.09,0:12:06.65,Default,,0,0,0,,Sticks and leaves?\Nls this a joke?
+Dialogue: 0,0:12:06.85,0:12:09.85,Default,,0,0,0,,There is no fun\Nin blasting such frail targets.
+Dialogue: 0,0:12:10.05,0:12:13.09,Default,,0,0,0,,Are you certain,\Nyoung master? Try.
+Dialogue: 0,0:12:13.29,0:12:14.93,Default,,0,0,0,,You may like what you see.
+Dialogue: 0,0:12:15.13,0:12:16.17,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:18.77,0:12:21.85,Default,,0,0,0,,Dancing lights! Pleasing.
+Dialogue: 0,0:12:22.05,0:12:23.93,Default,,0,0,0,,Let Thunder try his hand.
+Dialogue: 0,0:12:26.01,0:12:27.25,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:12:29.21,0:12:31.17,Default,,0,0,0,,Wondrous noise!
+Dialogue: 0,0:12:31.37,0:12:34.85,Default,,0,0,0,,See, brother?\NThere is no harm in our fun.
+Dialogue: 0,0:12:35.05,0:12:37.41,Default,,0,0,0,,And there is so much\Nfun to be had.
+Dialogue: 0,0:12:39.61,0:12:42.37,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:12:47.61,0:12:48.77,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:13:01.21,0:13:02.65,Default,,0,0,0,,More targets, old one.
+Dialogue: 0,0:13:02.85,0:13:04.97,Default,,0,0,0,,Yes. Please, give us more.
+Dialogue: 0,0:13:05.17,0:13:08.29,Default,,0,0,0,,That won't be necessary.\NYou've done quite enough.
+Dialogue: 0,0:13:15.25,0:13:17.05,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:13:21.65,0:13:24.41,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:13:25.85,0:13:27.09,Default,,0,0,0,,Rise!
+Dialogue: 0,0:13:34.21,0:13:38.13,Default,,0,0,0,,Burn, fire! Burn it all!
+Dialogue: 0,0:13:38.33,0:13:39.65,Default,,0,0,0,,(Robin)\NDidn't anyone ever tell you
+Dialogue: 0,0:13:39.85,0:13:42.69,Default,,0,0,0,,"Play with fire,\Nyou're going to get burned?"
+Dialogue: 0,0:13:45.49,0:13:47.29,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:13:54.61,0:13:56.85,Default,,0,0,0,,Good. Very good.
+Dialogue: 0,0:13:57.05,0:13:59.37,Default,,0,0,0,,Brother, what have we done?
+Dialogue: 0,0:14:13.29,0:14:14.77,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:14:14.97,0:14:17.69,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:14:21.09,0:14:22.93,Default,,0,0,0,,Boom
+Dialogue: 0,0:14:23.13,0:14:26.01,Default,,0,0,0,,Blaze can't spread\Nif there's nothing to burn.
+Dialogue: 0,0:14:26.21,0:14:28.81,Default,,0,0,0,,Azarath Metrion Zinthos!
+Dialogue: 0,0:14:30.69,0:14:31.77,Default,,0,0,0,,Good idea, Raven.
+Dialogue: 0,0:14:31.97,0:14:34.85,Default,,0,0,0,,Beast Boy, Starfire,\Nhelp her out.
+Dialogue: 0,0:14:35.05,0:14:36.05,Default,,0,0,0,,[growls]
+Dialogue: 0,0:14:43.61,0:14:44.89,Default,,0,0,0,,Boom
+Dialogue: 0,0:14:45.09,0:14:45.93,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:14:53.09,0:14:54.13,Default,,0,0,0,,Is he out?
+Dialogue: 0,0:14:58.41,0:14:59.85,Default,,0,0,0,,You had to ask.
+Dialogue: 0,0:15:01.77,0:15:03.01,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:15:08.57,0:15:10.05,Default,,0,0,0,,Go, young masters.
+Dialogue: 0,0:15:10.25,0:15:11.97,Default,,0,0,0,,Fire is your creation.
+Dialogue: 0,0:15:12.17,0:15:15.09,Default,,0,0,0,,They have no right\Nto destroy your fun.
+Dialogue: 0,0:15:15.29,0:15:18.17,Default,,0,0,0,,- Yes! We must fight.\N- But, brother..
+Dialogue: 0,0:15:18.37,0:15:21.09,Default,,0,0,0,,Do not annoy me with\Nyour foolish concerns. Come!
+Dialogue: 0,0:15:26.45,0:15:27.69,Default,,0,0,0,,_\N_ HYah!
+Dialogue: 0,0:15:38.77,0:15:41.05,Default,,0,0,0,,Robin, we meet at last.
+Dialogue: 0,0:15:41.25,0:15:44.33,Default,,0,0,0,,- Who are you?\N- Hyah!
+Dialogue: 0,0:15:45.21,0:15:46.09,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:15:49.33,0:15:52.09,Default,,0,0,0,,Azarath Metrion Zinthos!
+Dialogue: 0,0:16:00.85,0:16:01.73,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:16:04.21,0:16:06.65,Default,,0,0,0,,-Aah!\N{\i1}'{\i0} Aah! Ugh!
+Dialogue: 0,0:16:07.73,0:16:08.97,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:16:12.77,0:16:13.97,Default,,0,0,0,,[growls]
+Dialogue: 0,0:16:15.05,0:16:16.73,Default,,0,0,0,,Stand aside, green one.
+Dialogue: 0,0:16:16.93,0:16:18.61,Default,,0,0,0,,[roars]
+Dialogue: 0,0:16:25.49,0:16:27.53,Default,,0,0,0,,I do not wish to harm you.
+Dialogue: 0,0:16:27.73,0:16:30.57,Default,,0,0,0,,But you want to destroy\Nhomes and innocent lives?
+Dialogue: 0,0:16:30.77,0:16:31.53,Default,,0,0,0,,No.
+Dialogue: 0,0:16:31.73,0:16:33.37,Default,,0,0,0,,Then what are you fighting for?
+Dialogue: 0,0:16:33.57,0:16:35.21,Default,,0,0,0,,My brother and |..
+Dialogue: 0,0:16:35.41,0:16:38.49,Default,,0,0,0,,The old one says\Nwe are unique, gifted, better.
+Dialogue: 0,0:16:38.69,0:16:41.25,Default,,0,0,0,,Gifts don't make you\Nbetter, just different.
+Dialogue: 0,0:16:41.45,0:16:45.25,Default,,0,0,0,,It's how you use them\Nthat counts.
+Dialogue: 0,0:16:45.45,0:16:47.81,Default,,0,0,0,,It seems your power\Nhas its limit.
+Dialogue: 0,0:16:48.01,0:16:50.25,Default,,0,0,0,,But mine has none.
+Dialogue: 0,0:16:50.45,0:16:52.57,Default,,0,0,0,,Aah!
+Dialogue: 0,0:16:52.77,0:16:53.65,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:16:56.41,0:16:58.17,Default,,0,0,0,,You betray me?
+Dialogue: 0,0:16:58.37,0:16:59.97,Default,,0,0,0,,We have done wrong, my brother.
+Dialogue: 0,0:17:00.17,0:17:01.89,Default,,0,0,0,,Our fun must stop.
+Dialogue: 0,0:17:02.09,0:17:03.89,Default,,0,0,0,,No one commands Lightning
+Dialogue: 0,0:17:04.09,0:17:05.77,Default,,0,0,0,,not even Thunder!
+Dialogue: 0,0:17:05.97,0:17:07.93,Default,,0,0,0,,Aah! Ugh! Aah!
+Dialogue: 0,0:17:08.13,0:17:10.49,Default,,0,0,0,,Hyah! Hyah! Hyah!
+Dialogue: 0,0:17:10.69,0:17:13.09,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:13.29,0:17:14.49,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:17:22.61,0:17:24.77,Default,,0,0,0,,If those houses go,\Nthe whole city could go.
+Dialogue: 0,0:17:24.97,0:17:26.53,Default,,0,0,0,,We got to stop the fire.
+Dialogue: 0,0:17:26.73,0:17:28.89,Default,,0,0,0,,-How?\N- Any way we can.
+Dialogue: 0,0:17:34.17,0:17:35.05,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:17:40.33,0:17:44.93,Default,,0,0,0,,Tell me, brother,\Nare we still having fun?
+Dialogue: 0,0:17:45.13,0:17:47.37,Default,,0,0,0,,- No.\N- Observe.
+Dialogue: 0,0:18:00.37,0:18:03.69,Default,,0,0,0,,They also have gifts,\Nbut they use them for good
+Dialogue: 0,0:18:03.89,0:18:07.41,Default,,0,0,0,,while we waste ours\Non dangerous fun.
+Dialogue: 0,0:18:07.61,0:18:10.81,Default,,0,0,0,,If we are so special,\Nbrother, let us act special.
+Dialogue: 0,0:18:11.01,0:18:12.61,Default,,0,0,0,,We must help.
+Dialogue: 0,0:18:12.81,0:18:16.37,Default,,0,0,0,,But how?\NOur gifts can only destroy.
+Dialogue: 0,0:18:16.57,0:18:19.93,Default,,0,0,0,,True. But together\Nwe have another gift.
+Dialogue: 0,0:18:30.65,0:18:32.09,Default,,0,0,0,,[roars]
+Dialogue: 0,0:18:40.29,0:18:41.33,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:18:45.29,0:18:46.93,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:18:52.05,0:18:54.81,Default,,0,0,0,,[all cheering]
+Dialogue: 0,0:18:55.85,0:18:57.09,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:58.49,0:19:01.21,Default,,0,0,0,,Robin, is that\Nthe best you can do?
+Dialogue: 0,0:19:09.61,0:19:10.49,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:19:18.17,0:19:19.93,Default,,0,0,0,,Slade.
+Dialogue: 0,0:19:20.13,0:19:21.61,Default,,0,0,0,,Haughs]\NYeah!
+Dialogue: 0,0:19:21.81,0:19:23.21,Default,,0,0,0,,That's what I mean!\NVery nice!
+Dialogue: 0,0:19:26.89,0:19:31.09,Default,,0,0,0,,I am sorry\Nfor the trouble we have made.
+Dialogue: 0,0:19:31.29,0:19:33.85,Default,,0,0,0,,I am...a|so sorry.
+Dialogue: 0,0:19:34.05,0:19:36.97,Default,,0,0,0,,You have taught us much,\Ngreen one. Thank you.
+Dialogue: 0,0:19:37.17,0:19:40.61,Default,,0,0,0,,Don't thank me.\NThank the person who taught me.
+Dialogue: 0,0:19:40.81,0:19:43.93,Default,,0,0,0,,And thank you for helping\Nto defeat the flame monster.
+Dialogue: 0,0:19:46.77,0:19:48.57,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:19:51.77,0:19:54.13,Default,,0,0,0,,So Slade wants\Nto destroy the city.
+Dialogue: 0,0:19:54.33,0:19:56.57,Default,,0,0,0,,- Question is, why?\N- I don't know.
+Dialogue: 0,0:19:56.77,0:19:58.01,Default,,0,0,0,,But I will find out.
+Dialogue: 0,0:19:58.21,0:20:00.49,Default,,0,0,0,,And he won't get away with it.
+Dialogue: 0,0:20:00.69,0:20:04.93,Default,,0,0,0,,So...am I, you know,\Nstill a Clorbag?
+Dialogue: 0,0:20:05.13,0:20:06.65,Default,,0,0,0,,Hmm, no.
+Dialogue: 0,0:20:06.85,0:20:10.49,Default,,0,0,0,,I believe you are\Nmore of a Milnip Wusserloop.
+Dialogue: 0,0:20:12.01,0:20:13.13,Default,,0,0,0,,Sweet!
+Dialogue: 0,0:20:13.33,0:20:14.97,Default,,0,0,0,,{\i1}H'{\i0} Go Beast Boy I'm a Milnip N'
+Dialogue: 0,0:20:15.17,0:20:16.49,Default,,0,0,0,,{\i1}N'{\i0} Who's your Wusserloop NM'
+Dialogue: 0,0:20:16.69,0:20:20.49,Default,,0,0,0,,Huh? That is a good thing,\Nright, Star?
+Dialogue: 0,0:20:20.69,0:20:22.49,Default,,0,0,0,,[giggling]
+Dialogue: 0,0:20:22.69,0:20:23.53,Default,,0,0,0,,Star?
+Dialogue: 0,0:20:29.61,0:20:31.97,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:20:40.25,0:20:42.77,Default,,0,0,0,,{\i1}N'{\i0} T-E-E-N T-I-T-A-N-S N'
+Dialogue: 0,0:20:42.97,0:20:44.53,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:44.73,0:20:45.77,Default,,0,0,0,,{\i1}N' Let's go N"{\i0}
+Dialogue: 0,0:20:45.97,0:20:48.45,Default,,0,0,0,,{\i1}N'{\i0} T-E-E-N T-I-T-A-N-S N'
+Dialogue: 0,0:20:48.65,0:20:50.21,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:50.41,0:20:51.33,Default,,0,0,0,,{\i1}N' Let's go N"{\i0}
+Dialogue: 0,0:20:51.53,0:20:54.13,Default,,0,0,0,,{\i1}N'{\i0} T-E-E-N T-I-T-A-N-S N'
+Dialogue: 0,0:20:54.33,0:20:55.73,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:55.93,0:20:56.93,Default,,0,0,0,,{\i1}N' Let's go NH{\i0}
